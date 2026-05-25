@@ -1,0 +1,34 @@
+project:
+  name: scgpt-infection-immune-pbmc
+  status: planned-reproduction
+
+paths:
+  raw_data_dir: data/raw
+  processed_data_dir: data/processed
+  model_dir: models
+  output_dir: outputs
+
+dataset:
+  name: to_be_selected
+  source: GEO_OR_CELLXGENE
+  modality: scRNA-seq
+  tissue: PBMC
+  disease_context: infection_or_immunity
+
+model:
+  upstream_repo: https://github.com/bowang-lab/scGPT
+  checkpoint: whole_human_or_blood_checkpoint
+  task: annotation_or_reference_mapping
+
+analysis:
+  baseline_methods:
+    - scanpy_marker_based_annotation
+    - CellTypist
+  immune_focus:
+    - T_cells
+    - B_cells
+    - NK_cells
+    - monocytes
+    - interferon_response
+    - antigen_presentation
+    - cytokine_signaling

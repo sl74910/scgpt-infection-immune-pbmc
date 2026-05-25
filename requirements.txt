@@ -1,0 +1,11 @@
+numpy
+pandas
+scanpy
+anndata
+matplotlib
+seaborn
+scikit-learn
+torch
+celltypist
+jupyter
+pyyaml
